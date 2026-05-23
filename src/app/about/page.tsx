@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Image from "next/image";
 
 const BASE_URL =
   process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.globalbunkers.us";
@@ -98,16 +99,17 @@ export default function AboutPage() {
               </p>
               <p className="text-lg text-gray-700">
                 Our clients include private homeowners, businesses, and
-                institutions across the US who need protection that
+                institutions across California who need protection that
                 actually holds up.
               </p>
             </div>
-            <div className="aspect-[4/3] rounded-xl shadow-2xl overflow-hidden">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
+            <div className="relative aspect-[4/3] rounded-xl shadow-2xl overflow-hidden">
+              <Image
                 src="/images/imgi_5_PHOTO-2024-09-11-07-33-05.jpg"
                 alt="Global Bunkers Security Solutions"
-                className="w-full h-full object-cover"
+                fill
+                sizes="(max-width: 768px) 100vw, 50vw"
+                className="object-cover"
               />
             </div>
           </div>
@@ -155,12 +157,13 @@ export default function AboutPage() {
       <section className="section-padding">
         <div className="container-custom">
           <div className="grid md:grid-cols-2 gap-12 items-center">
-            <div className="aspect-[4/3] rounded-xl shadow-2xl overflow-hidden">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
+            <div className="relative aspect-[4/3] rounded-xl shadow-2xl overflow-hidden">
+              <Image
                 src="/images/imgi_4_Vince-and-Delia-Neuwirth.jpg"
                 alt="Vince and Delia Neuwirth - Founders of Global Bunkers US"
-                className="w-full h-full object-cover"
+                fill
+                sizes="(max-width: 768px) 100vw, 50vw"
+                className="object-cover"
               />
             </div>
             <div>

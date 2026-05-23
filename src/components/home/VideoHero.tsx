@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 
 const serviceLinks = [
   { label: "Panic & Safe Rooms", href: "/services/panic-safe-rooms" },
@@ -16,22 +17,25 @@ export default function VideoHero() {
     <div>
       {/* Video hero */}
       <section className="relative h-[560px] md:h-[620px] overflow-hidden bg-gray-900">
-        {/* Fallback image shown while video loads */}
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
+        {/* LCP image — paints immediately while video loads. priority loads it eagerly. */}
+        <Image
           src="/images/hero/hero-1.jpg"
           alt=""
           aria-hidden="true"
-          className="absolute inset-0 w-full h-full object-cover"
+          fill
+          priority
+          sizes="100vw"
+          className="object-cover"
         />
 
-        {/* Video Background */}
+        {/* Video background — preload metadata only, poster matches LCP image */}
         <video
           autoPlay
           muted
           loop
           playsInline
-          preload="auto"
+          preload="metadata"
+          poster="/images/hero/hero-1.jpg"
           className="absolute inset-0 w-full h-full object-cover"
         >
           <source src="/videos/globalbunkers.mp4" type="video/mp4" />
@@ -48,7 +52,7 @@ export default function VideoHero() {
                 Since 1988
               </p>
               <h1 className="text-4xl md:text-6xl font-bold mb-4 leading-tight">
-                Bunkers, Panic Rooms &amp; Bulletproof Security<br className="hidden md:block" /> — Since 1988
+                Bunkers, Panic Rooms &amp; Bulletproof Security
               </h1>
               <p className="text-lg md:text-xl mb-8 text-gray-200 max-w-xl">
                 Custom design, fabrication, and installation across California.

@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { serviceCategories } from "@/lib/service-data";
 import { seoContent } from "@/lib/seo-content";
 import Lightbox from "@/components/ui/Lightbox";
@@ -96,11 +97,12 @@ export default function ServicePageClient({
                   onClick={() => openLightbox(index)}
                   className="group relative aspect-[4/3] overflow-hidden rounded-lg shadow-md hover:shadow-xl transition-all duration-300 transform hover:scale-105"
                 >
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img
+                  <Image
                     src={image.url}
                     alt={image.alt}
-                    className="w-full h-full object-cover"
+                    fill
+                    sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                    className="object-cover"
                   />
                   <div className="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition-all duration-300 flex items-center justify-center">
                     <svg
@@ -134,10 +136,9 @@ export default function ServicePageClient({
               {seo.aboutParagraphs.map((paragraph, i) => (
                 <p
                   key={i}
-                  className="text-gray-700 leading-relaxed mb-6 text-lg"
-                >
-                  {paragraph}
-                </p>
+                  className="text-gray-700 leading-relaxed mb-6 text-lg [&_a]:text-accent [&_a]:font-semibold [&_a:hover]:underline"
+                  dangerouslySetInnerHTML={{ __html: paragraph }}
+                />
               ))}
 
               {/* What's Included */}
@@ -210,12 +211,13 @@ export default function ServicePageClient({
             <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
               {otherServices.slice(0, 4).map((cat) => (
                 <Link key={cat.id} href={`/services/${cat.slug}`} className="group">
-                  <div className="aspect-[4/3] rounded-lg mb-3 group-hover:shadow-lg transition-all overflow-hidden">
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img
+                  <div className="relative aspect-[4/3] rounded-lg mb-3 group-hover:shadow-lg transition-all overflow-hidden">
+                    <Image
                       src={cat.coverImage}
                       alt={cat.title}
-                      className="w-full h-full object-cover"
+                      fill
+                      sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                      className="object-cover"
                     />
                   </div>
                   <h3 className="font-semibold text-lg group-hover:text-primary transition-colors">
