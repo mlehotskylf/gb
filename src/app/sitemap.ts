@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { serviceMetaMap } from "@/lib/service-metadata";
+import { locationSlugs } from "@/lib/locations";
 
 const BASE_URL =
   process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.globalbunkers.us";
@@ -29,6 +30,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     },
     {
+      url: `${BASE_URL}/locations`,
+      lastModified: BUILD_DATE,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
       url: `${BASE_URL}/contact`,
       lastModified: BUILD_DATE,
       changeFrequency: "yearly",
@@ -45,5 +52,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })
   );
 
-  return [...staticRoutes, ...serviceRoutes];
+  const locationRoutes: MetadataRoute.Sitemap = locationSlugs.map((slug) => ({
+    url: `${BASE_URL}/locations/${slug}`,
+    lastModified: BUILD_DATE,
+    changeFrequency: "monthly" as const,
+    priority: 0.7,
+  }));
+
+  return [...staticRoutes, ...serviceRoutes, ...locationRoutes];
 }

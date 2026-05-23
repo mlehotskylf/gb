@@ -48,11 +48,11 @@ export default function VideoHero() {
                 Since 1988
               </p>
               <h1 className="text-4xl md:text-6xl font-bold mb-4 leading-tight">
-                Bunkers, Panic Rooms &amp; Bulletproof Security<br className="hidden md:block" /> — Bay Area Since 1988
+                Bunkers, Panic Rooms &amp; Bulletproof Security<br className="hidden md:block" /> — Since 1988
               </h1>
               <p className="text-lg md:text-xl mb-8 text-gray-200 max-w-xl">
-                When safety isn&apos;t optional. Custom underground bunkers, panic rooms,
-                vault rooms & bulletproof glass — built to protect what matters most.
+                Custom design, fabrication, and installation across California.
+                When safety isn&apos;t optional.
               </p>
               <div className="flex flex-wrap gap-4">
                 <Link

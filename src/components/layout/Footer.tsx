@@ -62,6 +62,14 @@ export default function Footer() {
                   Contact
                 </Link>
               </li>
+              <li>
+                <Link
+                  href="/locations"
+                  className="text-gray-400 hover:text-white transition-colors text-sm"
+                >
+                  Service Areas
+                </Link>
+              </li>
             </ul>
           </div>
 

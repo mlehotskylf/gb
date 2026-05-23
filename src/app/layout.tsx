@@ -5,6 +5,7 @@ import "./globals.css";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import { serviceMetaMap } from "@/lib/service-metadata";
+import { allServiceAreas } from "@/lib/service-areas";
 
 const raleway = Raleway({
   subsets: ["latin"],
@@ -56,17 +57,10 @@ const jsonLd = {
     opens: "00:00",
     closes: "23:59",
   })),
-  areaServed: [
-    { "@type": "City", name: "San Francisco" },
-    { "@type": "City", name: "Oakland" },
-    { "@type": "City", name: "San Jose" },
-    { "@type": "City", name: "Berkeley" },
-    { "@type": "City", name: "Palo Alto" },
-    { "@type": "AdministrativeArea", name: "Marin County" },
-    { "@type": "AdministrativeArea", name: "Bay Area" },
-    { "@type": "AdministrativeArea", name: "Silicon Valley" },
-    { "@type": "State", name: "California" },
-  ],
+  areaServed: allServiceAreas.map((a) => ({
+    "@type": a.type,
+    name: a.name,
+  })),
   hasOfferCatalog: {
     "@type": "OfferCatalog",
     name: "Security Solutions",

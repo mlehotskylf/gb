@@ -5,30 +5,64 @@ const BASE_URL =
   process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.globalbunkers.us";
 
 export const metadata: Metadata = {
-  title: "About Global Bunkers US | San Francisco Security Experts",
+  title: "About Global Bunkers US | California Security Experts Since 1988",
   description:
-    "Since 1988, Global Bunkers US has served San Francisco and the Bay Area with custom bunkers, panic rooms & safes. 35+ years of expertise. Free consultation.",
+    "Since 1988, Global Bunkers US has built custom bunkers, panic rooms, vault rooms, and bulletproof installations across the Bay Area and California. 35+ years of in-house fabrication and engineering. Free consultation.",
   keywords: [
-    "Global Bunkers US San Francisco",
+    "Global Bunkers US",
     "Bay Area security company",
-    "bunker installation California",
-    "safe room experts SF",
+    "California bunker contractor",
+    "panic room experts",
+    "Vince Neuwirth",
     "security solutions since 1988",
   ],
   alternates: {
     canonical: `${BASE_URL}/about`,
   },
   openGraph: {
-    title: "About Global Bunkers US | San Francisco Security Experts",
+    title: "About Global Bunkers US | California Security Experts Since 1988",
     description:
-      "Since 1988, Global Bunkers US has served San Francisco and the Bay Area with custom bunkers, panic rooms & safes. 35+ years of expertise. Free consultation.",
+      "Since 1988, Global Bunkers US has built custom bunkers, panic rooms, vault rooms, and bulletproof installations across the Bay Area and California.",
     url: `${BASE_URL}/about`,
+  },
+};
+
+const aboutSchema = {
+  "@context": "https://schema.org",
+  "@type": "AboutPage",
+  url: `${BASE_URL}/about`,
+  mainEntity: {
+    "@type": "Organization",
+    name: "Global Bunkers US",
+    foundingDate: "1988",
+    founder: {
+      "@type": "Person",
+      name: "Vince Neuwirth",
+      jobTitle: "Founder",
+    },
+    url: BASE_URL,
+    description:
+      "Custom bunker, panic room, vault room, and bulletproof glass design and installation. Family-founded in San Francisco in 1988.",
+    knowsAbout: [
+      "Custom bunker design",
+      "Panic room installation",
+      "Vault room fabrication",
+      "Bulletproof glass installation",
+      "High-security safe installation",
+      "Bank vault liquidation",
+      "Ballistic protection",
+      "NBC air filtration",
+    ],
   },
 };
 
 export default function AboutPage() {
   return (
     <div className="bg-white">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(aboutSchema) }}
+      />
       {/* Hero Section */}
       <section className="bg-[#0a0a0f] text-white py-20">
         <div className="container-custom">
@@ -135,7 +169,7 @@ export default function AboutPage() {
               </h2>
               <p className="text-lg text-gray-700 mb-4">
                 With over 35 years of experience, our team has successfully
-                completed hundreds of security projects across the United States.
+                completed hundreds of security projects across California.
                 We have worked with private individuals, businesses, and
                 institutions to create customized security solutions that meet
                 the highest standards.

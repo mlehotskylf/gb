@@ -6,31 +6,74 @@ const BASE_URL =
   process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.globalbunkers.us";
 
 export const metadata: Metadata = {
-  title: "Security Services | Bunkers & Panic Rooms | Bay Area",
+  title: "Security Services | Bunkers, Panic Rooms, Vaults | Bay Area & California",
   description:
-    "Custom bunkers, panic rooms, bulletproof glass & safes in the Bay Area. Over 35 years of security expertise. Contact us today for a free consultation.",
+    "Custom bunkers, panic rooms, vault rooms, bulletproof glass, and high-security safes across the Bay Area and California. 35+ years of in-house fabrication and engineering. Free consultation.",
   keywords: [
     "security services Bay Area",
-    "bunkers California",
-    "panic rooms San Francisco",
+    "California bunker contractor",
+    "panic rooms California",
+    "vault room installation",
     "bulletproof glass Bay Area",
     "bank vault liquidation",
-    "safe installation CA",
+    "high-security safe installation",
   ],
   alternates: {
     canonical: `${BASE_URL}/services`,
   },
   openGraph: {
-    title: "Security Services | Bunkers & Panic Rooms | Bay Area",
+    title: "Security Services | Bunkers, Panic Rooms, Vaults | Bay Area & California",
     description:
-      "Custom bunkers, panic rooms, bulletproof glass & safes in the Bay Area. 35+ years of security expertise. Contact us for a free consultation.",
+      "Custom bunkers, panic rooms, vault rooms, bulletproof glass, and high-security safes across the Bay Area and California.",
     url: `${BASE_URL}/services`,
   },
+};
+
+const servicesHubSchema = {
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  url: `${BASE_URL}/services`,
+  name: "Security Services",
+  description:
+    "Complete list of custom security services from Global Bunkers US: bunkers, panic rooms, vault rooms, bulletproof glass, high-security safes, and bank vault liquidation.",
+  mainEntity: {
+    "@type": "ItemList",
+    itemListElement: [
+      { slug: "panic-safe-rooms", name: "Panic & Safe Rooms" },
+      { slug: "vault-rooms", name: "Vault Rooms" },
+      { slug: "bunkers", name: "Bunkers & Bomb Shelters" },
+      { slug: "bulletproof-glass", name: "Bulletproof Glass" },
+      { slug: "safes", name: "High-Security Safes" },
+      { slug: "bank-liquidation", name: "Bank Vault Liquidation" },
+    ].map((s, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      url: `${BASE_URL}/services/${s.slug}`,
+      name: s.name,
+    })),
+  },
+};
+
+const servicesBreadcrumbSchema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Home", item: BASE_URL },
+    { "@type": "ListItem", position: 2, name: "Services", item: `${BASE_URL}/services` },
+  ],
 };
 
 export default function ServicesPage() {
   return (
     <div className="bg-white">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(servicesHubSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(servicesBreadcrumbSchema) }}
+      />
       {/* Hero Section */}
       <section className="bg-[#0a0a0f] text-white py-20">
         <div className="container-custom">
@@ -53,6 +96,14 @@ export default function ServicesPage() {
             property, threat profile, and budget — we don&apos;t sell
             off-the-shelf solutions. Our team handles the full process: site
             assessment, design, fabrication, delivery, and installation.
+          </p>
+          <p className="text-lg text-gray-600 leading-relaxed mb-4">
+            We serve clients across the San Francisco Bay Area — including
+            Palo Alto, Atherton, Hillsborough, Woodside, Marin County, Pacific
+            Heights, and Silicon Valley — and travel statewide for projects
+            anywhere in California, from Napa Valley and Sonoma estates to
+            Lake Tahoe, the Sierra Nevada, and Central Coast properties through
+            Monterey, Carmel, and San Luis Obispo.
           </p>
           <p className="text-lg text-gray-600 leading-relaxed">
             Browse our services below. Each page includes a full project gallery
