@@ -12,7 +12,7 @@ const BASE_URL =
 export const metadata: Metadata = {
   title: "Global Bunkers US | Bay Area Security Solutions Since 1988",
   description:
-    "San Francisco's premier provider of bunkers, panic rooms, bulletproof glass & safes since 1988. Serving the Bay Area. Free consultation: (415) 990-8051.",
+    "San Francisco's premier provider of bunkers, panic rooms, bulletproof glass, safes & safe deposit boxes since 1988. Authorized LiquidView dealer. Serving California. Free consultation: (415) 990-8051.",
   keywords: [
     "bunkers San Francisco",
     "panic rooms Bay Area",
@@ -20,6 +20,10 @@ export const metadata: Metadata = {
     "safe rooms SF",
     "security solutions Bay Area",
     "bomb shelter California",
+    "safe deposit boxes California",
+    "digital windows California",
+    "LiquidView dealer Bay Area",
+    "vault rooms San Francisco",
   ],
   alternates: {
     canonical: BASE_URL,
@@ -27,7 +31,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Global Bunkers US | Bay Area Security Solutions Since 1988",
     description:
-      "San Francisco's premier provider of bunkers, panic rooms, bulletproof glass & safes since 1988. Serving the Bay Area. Free consultation: (415) 990-8051.",
+      "San Francisco's premier provider of bunkers, panic rooms, bulletproof glass, safes & safe deposit boxes since 1988. Authorized LiquidView dealer. Serving California. Free consultation: (415) 990-8051.",
     url: BASE_URL,
   },
 };

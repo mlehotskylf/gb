@@ -7,9 +7,9 @@ const BASE_URL =
   process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.globalbunkers.us";
 
 export const metadata: Metadata = {
-  title: "Security Services | Bunkers, Panic Rooms, Vaults | Bay Area & California",
+  title: "Security Services | Bunkers, Panic Rooms, Safes & More | Bay Area & California",
   description:
-    "Custom bunkers, panic rooms, vault rooms, bulletproof glass, and high-security safes across the Bay Area and California. 35+ years of in-house fabrication and engineering. Free consultation.",
+    "Custom bunkers, panic rooms, vault rooms, bulletproof glass, safes, safe deposit boxes, and LiquidView digital windows across the Bay Area and California. 35+ years of in-house fabrication. Free consultation.",
   keywords: [
     "security services Bay Area",
     "California bunker contractor",
@@ -18,14 +18,16 @@ export const metadata: Metadata = {
     "bulletproof glass Bay Area",
     "bank vault liquidation",
     "high-security safe installation",
+    "safe deposit boxes California",
+    "LiquidView digital windows dealer",
   ],
   alternates: {
     canonical: `${BASE_URL}/services`,
   },
   openGraph: {
-    title: "Security Services | Bunkers, Panic Rooms, Vaults | Bay Area & California",
+    title: "Security Services | Bunkers, Panic Rooms, Safes & More | Bay Area & California",
     description:
-      "Custom bunkers, panic rooms, vault rooms, bulletproof glass, and high-security safes across the Bay Area and California.",
+      "Custom bunkers, panic rooms, vault rooms, bulletproof glass, safes, safe deposit boxes, and LiquidView digital windows across the Bay Area and California.",
     url: `${BASE_URL}/services`,
   },
 };
