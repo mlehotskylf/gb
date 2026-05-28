@@ -44,7 +44,7 @@ export default function VideoHero() {
               Since 1988
             </p>
             <h1 className="text-lg md:text-4xl lg:text-5xl font-bold text-white mb-3 md:mb-5 leading-tight">
-              Bunkers, Panic Rooms &amp; Bulletproof Security
+              Bunkers, Panic Rooms, Bulletproof Security &amp; More
             </h1>
             <p className="text-xs md:text-lg text-gray-300 mb-3 md:mb-8">
               Custom design, fabrication, and installation across California.
