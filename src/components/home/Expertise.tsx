@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export default function Expertise() {
   const expertiseAreas = [
     {
@@ -66,6 +68,12 @@ export default function Expertise() {
                 </div>
               ))}
             </div>
+            <p className="text-gray-400 text-sm mt-8">
+              Serving the Bay Area, Silicon Valley, Marin County, Napa, Lake Tahoe, and beyond.{" "}
+              <Link href="/locations" className="text-accent hover:underline font-semibold">
+                View all service areas →
+              </Link>
+            </p>
           </div>
 
           {/* Right — expertise cards */}
