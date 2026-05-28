@@ -60,7 +60,7 @@ export default function LocationsPage() {
       />
 
       {/* Hero */}
-      <section className="bg-[#0a0a0f] text-white py-20">
+      <section className="bg-[#1e2d45] text-white py-20">
         <div className="container-custom">
           <p className="text-accent font-semibold tracking-widest uppercase text-sm mb-3">
             Where We Work

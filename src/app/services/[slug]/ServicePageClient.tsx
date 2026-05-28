@@ -45,7 +45,7 @@ export default function ServicePageClient({
     <>
       <div className="bg-white">
         {/* Hero Section */}
-        <section className="bg-gradient-to-r from-primary to-secondary text-white py-20">
+        <section className="bg-[#3d4f6b] text-white py-20">
           <div className="container-custom">
             <div className="mb-4">
               <Link
@@ -79,7 +79,7 @@ export default function ServicePageClient({
 
         {/* LiquidView Videos — digital-windows only */}
         {service.slug === "digital-windows" && (
-          <section className="bg-[#0a0a0f] py-14">
+          <section className="bg-[#1e2d45] py-14">
             <div className="container-custom">
               {/* Hero video */}
               <div className="mb-4">

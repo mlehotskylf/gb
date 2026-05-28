@@ -10,16 +10,16 @@ const config: Config = {
     extend: {
       colors: {
         primary: {
-          DEFAULT: "#1a1a1a",
-          light: "#2d2d2d",
+          DEFAULT: "#0d0d0f",
+          light: "#1e1e22",
         },
         secondary: {
-          DEFAULT: "#0f172a",
-          light: "#1e293b",
+          DEFAULT: "#111827",
+          light: "#1c2636",
         },
         accent: {
-          DEFAULT: "#c9a961",
-          light: "#d4b876",
+          DEFAULT: "#3b6ea5",
+          light: "#4d82ba",
         },
         steel: {
           DEFAULT: "#2563eb",

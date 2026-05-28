@@ -15,7 +15,7 @@ const serviceLinks = [
 
 export default function VideoHero() {
   return (
-    <section className="bg-gray-900">
+    <section className="bg-[#3d4f6b]">
       <div className="container-custom">
         <div className="grid grid-cols-2 md:grid-cols-5 min-h-[320px] md:min-h-[340px]">
 

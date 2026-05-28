@@ -57,7 +57,7 @@ export default function WhyChooseUs() {
   ];
 
   return (
-    <section className="section-padding bg-[#0a0a0f] text-white">
+    <section className="section-padding bg-[#1e2433] text-white">
       <div className="container-custom">
         <div className="text-center mb-16">
           <p className="text-accent font-semibold tracking-widest uppercase text-sm mb-3">Why Us</p>

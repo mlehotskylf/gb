@@ -45,7 +45,7 @@ export default function Expertise() {
   ];
 
   return (
-    <section className="section-padding bg-secondary text-white">
+    <section className="section-padding bg-[#243044] text-white">
       <div className="container-custom">
         <div className="grid lg:grid-cols-2 gap-16 items-center">
           {/* Left — text + stats */}

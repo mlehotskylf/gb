@@ -80,7 +80,7 @@ export default function ServicesPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(servicesBreadcrumbSchema) }}
       />
       {/* Hero Section */}
-      <section className="bg-[#0a0a0f] text-white py-20">
+      <section className="bg-[#1e2d45] text-white py-20">
         <div className="container-custom">
           <p className="text-accent font-semibold tracking-widest uppercase text-sm mb-3">What We Build</p>
           <h1 className="text-4xl md:text-6xl font-bold mb-6">Our Services</h1>
@@ -159,7 +159,7 @@ export default function ServicesPage() {
       </section>
 
       {/* Why Us */}
-      <section className="py-14 bg-[#0a0a0f] text-white">
+      <section className="py-14 bg-[#1e2d45] text-white">
         <div className="container-custom max-w-4xl">
           <p className="text-accent font-semibold tracking-widest uppercase text-sm mb-3">Why Us</p>
           <h2 className="text-3xl font-bold mb-8">Why Global Bunkers US?</h2>

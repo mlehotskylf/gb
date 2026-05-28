@@ -65,7 +65,7 @@ export default function AboutPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(aboutSchema) }}
       />
       {/* Hero Section */}
-      <section className="bg-[#0a0a0f] text-white py-20">
+      <section className="bg-[#1e2d45] text-white py-20">
         <div className="container-custom">
           <p className="text-accent font-semibold tracking-widest uppercase text-sm mb-3">Since 1988</p>
           <h1 className="text-4xl md:text-6xl font-bold mb-6">About Us</h1>
@@ -117,7 +117,7 @@ export default function AboutPage() {
       </section>
 
       {/* Services Section */}
-      <section className="section-padding bg-[#0a0a0f] text-white">
+      <section className="section-padding bg-[#1e2d45] text-white">
         <div className="container-custom">
           <p className="text-accent font-semibold tracking-widest uppercase text-sm mb-3 text-center">What We Build</p>
           <h2 className="text-3xl md:text-4xl font-bold mb-12 text-center">
@@ -131,6 +131,8 @@ export default function AboutPage() {
               { title: "Bulletproof Glass Doors & Windows", description: "Military-grade transparent armor for windows, doors, and partitions to protect against ballistic threats.", href: "/services/bulletproof-glass" },
               { title: "Any Type of Safes", description: "Any type of safe from compact personal safes to large vault systems for maximum security of your valuables.", href: "/services/safes" },
               { title: "Bank Liquidation", description: "Specialized services for acquiring and repurposing high-security equipment from decommissioned financial institutions.", href: "/services/bank-liquidation" },
+              { title: "Safe Deposit Boxes", description: "Bank-grade safe deposit boxes sold and installed for private clients and businesses needing individual locked storage.", href: "/services/safe-deposit-boxes" },
+              { title: "Liquid Digital Windows", description: "LiquidView smart glass panels that transform any wall into a dynamic, privacy-switchable digital window.", href: "/services/digital-windows" },
             ].map((service) => (
               <Link
                 key={service.title}

@@ -64,7 +64,7 @@ export default function HowItWorks() {
         <div className="text-center mt-16">
           <Link
             href="/contact"
-            className="inline-flex items-center gap-2 bg-primary hover:bg-primary-light text-white font-bold px-10 py-4 rounded-lg transition-colors duration-200"
+            className="inline-flex items-center gap-2 bg-[#3d4f6b] hover:bg-[#4d5f7b] text-white font-bold px-10 py-4 rounded-lg transition-colors duration-200"
           >
             Schedule Your Free Consultation
             <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">

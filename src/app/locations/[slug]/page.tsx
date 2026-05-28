@@ -92,7 +92,7 @@ export default function LocationPage({ params }: { params: { slug: string } }) {
       />
 
       {/* Hero */}
-      <section className="bg-gradient-to-r from-primary to-secondary text-white py-20">
+      <section className="bg-[#3d4f6b] text-white py-20">
         <div className="container-custom">
           <div className="mb-4">
             <Link
