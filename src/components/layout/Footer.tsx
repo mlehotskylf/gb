@@ -67,7 +67,7 @@ export default function Footer() {
               <li>
                 <Link
                   href="/locations"
-                  className="text-gray-400 hover:text-white transition-colors text-sm"
+                  className="text-gray-300 hover:text-white transition-colors"
                 >
                   Service Areas
                 </Link>
