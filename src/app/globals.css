@@ -18,7 +18,7 @@
 
 @layer components {
   .btn-primary {
-    @apply px-6 py-3 bg-primary text-white font-semibold rounded-lg hover:bg-primary-light transition-colors duration-200;
+    @apply px-6 py-3 bg-accent text-white font-semibold rounded-lg hover:bg-accent-light transition-colors duration-200;
   }
 
   .btn-secondary {
