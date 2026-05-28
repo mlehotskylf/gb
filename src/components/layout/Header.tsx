@@ -22,7 +22,6 @@ const navigation = [
     ],
   },
   { name: "About", href: "/about" },
-  { name: "Service Areas", href: "/locations" },
   { name: "Contact", href: "/contact" },
 ];
 
