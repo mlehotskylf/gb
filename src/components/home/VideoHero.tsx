@@ -28,18 +28,10 @@ export default function VideoHero() {
               <Link
                 key={s.href}
                 href={s.href}
-                className="w-full text-left font-semibold text-gray-900 px-5 py-3 rounded-lg transition-all duration-200 flex items-center justify-between group border border-white/30 hover:border-white/60 hover:brightness-110"
-                style={{
-                  backgroundImage: "url('/images/brushed-steel.png')",
-                  backgroundSize: "100% 100%",
-                  boxShadow: "inset 0 1px 0 rgba(255,255,255,0.6), inset 0 -1px 0 rgba(0,0,0,0.3), 0 3px 8px rgba(0,0,0,0.5)",
-                  textShadow: "0 1px 0 rgba(255,255,255,0.5)",
-                  color: "#111",
-                  border: "1px solid #606468",
-                }}
+                className="w-full text-left font-semibold text-white bg-white/10 hover:bg-accent border border-white/20 hover:border-accent px-5 py-3 rounded-lg transition-all duration-200 flex items-center justify-between group"
               >
                 {s.label}
-                <svg className="w-4 h-4 opacity-40 group-hover:opacity-70 transition-opacity flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <svg className="w-4 h-4 opacity-50 group-hover:opacity-100 transition-opacity" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
                 </svg>
               </Link>
