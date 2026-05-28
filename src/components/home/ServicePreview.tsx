@@ -46,6 +46,20 @@ const services = [
     image: "/images/galleries/bank-liquidation/bank-1.jpg",
     link: "/services/bank-liquidation",
   },
+  {
+    id: "safe-deposit-boxes",
+    title: "Safe Deposit Boxes",
+    description: "Bank-grade deposit boxes sold and installed for private homes and businesses",
+    image: "/images/galleries/safe-deposit-boxes/sdb-1.jpg",
+    link: "/services/safe-deposit-boxes",
+  },
+  {
+    id: "digital-windows",
+    title: "Liquid Digital Windows",
+    description: "8K digital windows that bring the world into any windowless room",
+    image: "/images/galleries/digital-windows/dw-1.jpg",
+    link: "/services/digital-windows",
+  },
 ];
 
 export default function ServicePreview() {

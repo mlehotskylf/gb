@@ -40,7 +40,6 @@ export default function Expertise() {
 
   const stats = [
     { value: "35+", label: "Years in business" },
-    { value: "500+", label: "Projects completed" },
     { value: "24/7", label: "Emergency availability" },
     { value: "100%", label: "Custom built" },
   ];

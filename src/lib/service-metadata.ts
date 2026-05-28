@@ -100,4 +100,35 @@ export const serviceMetaMap: Record<string, ServiceMeta> = {
     ],
     canonical: `${BASE_URL}/services/safes`,
   },
+  "safe-deposit-boxes": {
+    title: "Safe Deposit Boxes | Sale & Installation | Bay Area & California",
+    description:
+      "Bank-grade safe deposit boxes sold and installed for homes, private vaults, and businesses across California. Individual units and complete modular systems. Free consultation.",
+    keywords: [
+      "safe deposit boxes California",
+      "safe deposit box installation Bay Area",
+      "private safe deposit box",
+      "home safe deposit box",
+      "modular safe deposit system",
+      "bank-grade deposit box",
+      "safe deposit vault California",
+    ],
+    canonical: `${BASE_URL}/services/safe-deposit-boxes`,
+  },
+  "digital-windows": {
+    title: "Liquid Digital Windows | LiquidView Authorized Dealer | California",
+    description:
+      "Authorized LiquidView dealer serving California. 8K digital windows for bunkers, panic rooms, and luxury interiors. Stanford-validated wellness benefits. Starting at $9,999. Free consultation.",
+    keywords: [
+      "digital windows California",
+      "LiquidView dealer California",
+      "digital window bunker",
+      "windowless room solution",
+      "8K digital window",
+      "luxury digital window Bay Area",
+      "panic room digital window",
+      "LiquidView installation",
+    ],
+    canonical: `${BASE_URL}/services/digital-windows`,
+  },
 };

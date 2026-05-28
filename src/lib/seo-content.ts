@@ -311,4 +311,99 @@ export const seoContent: Record<string, ServiceSeoContent> = {
       },
     ],
   },
+  "safe-deposit-boxes": {
+    aboutTitle: "Safe Deposit Boxes for Private Homes & Businesses",
+    aboutParagraphs: [
+      "Safe deposit boxes aren't just for banks anymore. Whether you're outfitting a private vault room, a home office, or a commercial facility, individually keyed, bank-grade deposit boxes give you the most organized and access-controlled way to store documents, jewelry, coins, passports, USB drives, and other irreplaceable items. Each box is independently locked, so multiple family members, partners, or clients can each maintain private, dedicated storage within a single secure installation.",
+      "Global Bunkers sells and installs safe deposit box systems across the Bay Area and California — from single units embedded in an existing vault room to full modular arrays holding dozens of individually locked boxes. We source bank-grade units from the same manufacturers that supply financial institutions, ensuring you get the same tamper-resistant, drill-resistant construction banks rely on. Sizes range from small personal boxes for documents and jewelry to large boxes for firearms, collectibles, and high-value assets.",
+      "Safe deposit boxes pair naturally with our <a href=\"/services/vault-rooms\">vault room</a> and <a href=\"/services/safes\">safe</a> installations — many clients incorporate a modular box system into the walls of a dedicated vault room, creating a complete private banking environment in their home or business. We handle everything from layout design and box selection to installation and final testing, ensuring each lock operates smoothly and each box is properly anchored.",
+    ],
+    featuresTitle: "What's Included",
+    features: [
+      "Bank-grade safe deposit boxes in multiple sizes — from small document boxes to large collectible storage",
+      "Individual key locks for each box — dual-key systems available for shared access control",
+      "Modular wall-mount systems holding 6 to 100+ boxes in a single installation",
+      "Drill-resistant, tamper-resistant steel construction matching bank specifications",
+      "Integration with existing vault rooms, safe rooms, and custom millwork surrounds",
+      "Complete installation including anchoring, alignment, and lock testing",
+      "Replacement key and lock services for existing systems",
+      "Commercial installations for law firms, jewelers, private clubs, and estate offices",
+    ],
+    faqTitle: "Frequently Asked Questions",
+    faqs: [
+      {
+        question: "Can I install safe deposit boxes at home?",
+        answer:
+          "Absolutely. Safe deposit boxes are increasingly popular in high-end residential vaults and home offices. We install individual units as standalone pieces or as full modular arrays integrated into wall millwork or a dedicated vault room. You get the same bank-grade construction and individual key control without relying on a bank's business hours.",
+      },
+      {
+        question: "How many boxes can I install?",
+        answer:
+          "There's no practical limit. Modular systems can be configured with as few as 6 boxes or as many as 100+, depending on available wall space. We design the layout around your room dimensions and storage needs, then install the full array in a single visit.",
+      },
+      {
+        question: "What sizes are available?",
+        answer:
+          "Standard safe deposit box sizes range from 2\"×5\" (for documents and flash drives) up to 10\"×15\" or larger for jewelry, coins, collectibles, and small firearms. We'll help you select the right mix of sizes for your specific storage needs.",
+      },
+      {
+        question: "Are these the same boxes banks use?",
+        answer:
+          "Yes. We source from the same manufacturers that supply financial institutions — the same drill-resistant, tamper-resistant steel construction and individual key-lock mechanisms. The difference is we install them in your private space rather than a bank branch.",
+      },
+      {
+        question: "Can multiple people have access to the same system?",
+        answer:
+          "Yes, but with individual control. Each box has its own independent lock and key, so family members, business partners, or clients can each access only their assigned box. This is ideal for estate offices, law firms, private clubs, and any shared facility where privacy between users matters.",
+      },
+    ],
+  },
+  "digital-windows": {
+    aboutTitle: "Digital Windows That Bring the World Into Any Room",
+    aboutParagraphs: [
+      "Every bunker, panic room, and windowless space has the same problem: isolation. Being cut off from natural light and the outside world creates stress, anxiety, and a sense of confinement — exactly the opposite of what a security investment should deliver. LiquidView digital windows solve this at the highest possible level. Each unit plays continuous 8K video of real-world locations — filmed over 24 full hours by National Geographic-level cinematographers — that evolve through sunrise, golden hour, and night in sync with the actual time of day where you are. The result doesn't look like a TV. It looks like a window.",
+      "As an authorized LiquidView dealer, Global Bunkers is uniquely positioned to pair this technology with the security installations we build. A panic room with a LiquidView window stops feeling like a bunker and starts feeling like a room with a view of Venice, the Hawaiian coast, or a Manhattan marina. Stanford University has published clinical research validating that LiquidView reduces heart rate, calms the sympathetic nervous system, and alters brain wave activity in ways equivalent to actual outdoor views. This isn't entertainment — it's architecture.",
+      "LiquidView is featured on Shark Tank (Season 17), endorsed by Lori Greiner as \"one of the coolest products ever pitched,\" and installed at institutions including the JW Marriott, Mayo Clinic, Boston Children's Hospital, and NYC FC's facilities. We bring this same technology to private residences and commercial security installations across California — fully integrated with your existing design, installed by the same team that builds your vault or panic room.",
+    ],
+    featuresTitle: "What's Included",
+    features: [
+      "8K video resolution — filmed with feature film cameras by National Geographic-level cinematographers",
+      "24-hour capture per location — real sunrise, golden hour, and night transitions synced to your local time",
+      "Growing content library: Venice, NYC Marina, Miami, Nice (France), Hawaii, and more",
+      "Patented 'Unexpected Events' — realistic random content (wildlife, boats, weather) to mimic real windows",
+      "Two models: The Vista (single window) and The Panorama (multi-panel seamless landscape)",
+      "Two installation types: InWall (recessed, flush finish) and OnWall (surface mount, no wall modification)",
+      "Stanford University clinical research validating stress reduction and wellness benefits",
+      "Perfect for bunkers, panic rooms, home theaters, wine cellars, spa rooms, and windowless offices",
+      "Professional installation by Global Bunkers — coordinated with any concurrent security build",
+    ],
+    faqTitle: "Frequently Asked Questions",
+    faqs: [
+      {
+        question: "How realistic does it look?",
+        answer:
+          "Extremely realistic. LiquidView is filmed at 8K resolution using feature film cameras over a full 24-hour period, capturing real light, weather, and movement. The content evolves continuously throughout the day in sync with actual sunrise and sunset times. Stanford University clinical studies found it produces measurable physiological responses equivalent to real outdoor views — reduced heart rate, lowered anxiety, and altered brain wave activity.",
+      },
+      {
+        question: "How does it work in a bunker or panic room?",
+        answer:
+          "We mount the unit on any interior wall — either recessed (InWall) or surface-mounted (OnWall) — and connect it to power. No exterior wall access or natural light is needed. The display runs continuously and automatically transitions through the day. It transforms an otherwise claustrophobic space into a room that feels open and connected to the outside world.",
+      },
+      {
+        question: "What size units are available?",
+        answer:
+          "LiquidView offers The Vista (single large-format window) and The Panorama (multi-panel system for wider, seamless landscapes). Both are available in InWall (recessed into the wall, requires 7.5\" depth) and OnWall (surface-mounted, no structural modification needed) configurations. We'll help you choose the right model for your room dimensions.",
+      },
+      {
+        question: "How much does it cost?",
+        answer:
+          "The full digital window experience (display + media player + content library) starts at $9,999. Installation by our team is additional and depends on the configuration. Contact us for a full quote including installation.",
+      },
+      {
+        question: "Can I choose which location is displayed?",
+        answer:
+          "Yes. LiquidView's content library includes multiple locations — Venice, NYC Marina, Miami Brickell, Nice (France), Hawaii, and more — and the library is continuously growing. You select your preferred view, and the system cycles through it across the full 24-hour capture, keeping it dynamic and never repetitive.",
+      },
+    ],
+  },
 };

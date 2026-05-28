@@ -216,6 +216,40 @@ export const serviceCategories: ServiceCategory[] = [
       { id: "safe-4", url: "/images/galleries/safes/safe-4.jpg", alt: "Custom safe system" },
     ],
   },
+  {
+    id: "safe-deposit-boxes",
+    title: "Safe Deposit Boxes",
+    slug: "safe-deposit-boxes",
+    description:
+      "Bank-grade safe deposit boxes for homes, businesses, and private vaults. We sell and install individual units and complete modular systems — the same security banks trust, now available for private installation.",
+    coverImage: "/images/galleries/safe-deposit-boxes/sdb-1.jpg",
+    images: [
+      { id: "sdb-1", url: "/images/galleries/safe-deposit-boxes/sdb-1.jpg", alt: "Safe deposit box installation" },
+      { id: "sdb-2", url: "/images/galleries/safe-deposit-boxes/sdb-2.jpg", alt: "Bank-grade safe deposit boxes" },
+      { id: "sdb-3", url: "/images/galleries/safe-deposit-boxes/sdb-3.jpg", alt: "Safe deposit box system" },
+      { id: "sdb-4", url: "/images/galleries/safe-deposit-boxes/sdb-4.jpg", alt: "Private safe deposit box" },
+      { id: "sdb-5", url: "/images/galleries/safe-deposit-boxes/sdb-5.jpg", alt: "Safe deposit vault" },
+      { id: "sdb-6", url: "/images/galleries/safe-deposit-boxes/sdb-6.jpg", alt: "Commercial safe deposit installation" },
+    ],
+  },
+  {
+    id: "digital-windows",
+    title: "Liquid Digital Windows",
+    slug: "digital-windows",
+    description:
+      "Transform any windowless room into a sanctuary of calm and natural beauty. LiquidView digital windows deliver 8K, 24-hour video of breathtaking locations worldwide — scientifically proven to reduce stress and restore wellbeing. Perfect for bunkers, panic rooms, and luxury interiors.",
+    coverImage: "/images/galleries/digital-windows/dw-1.jpg",
+    images: [
+      { id: "dw-1", url: "/images/galleries/digital-windows/dw-1.jpg", alt: "LiquidView digital window installation" },
+      { id: "dw-2", url: "/images/galleries/digital-windows/dw-2.avif", alt: "Digital window in luxury interior" },
+      { id: "dw-3", url: "/images/galleries/digital-windows/dw-3.avif", alt: "LiquidView office installation" },
+      { id: "dw-4", url: "/images/galleries/digital-windows/dw-4.avif", alt: "Digital window wellness space" },
+      { id: "dw-5", url: "/images/galleries/digital-windows/dw-5.png", alt: "LiquidView Vista product" },
+      { id: "dw-6", url: "/images/galleries/digital-windows/dw-6.png", alt: "LiquidView Panorama product" },
+      { id: "dw-7", url: "/images/galleries/digital-windows/dw-7.avif", alt: "Digital window InWall installation" },
+      { id: "dw-8", url: "/images/galleries/digital-windows/dw-8.avif", alt: "Digital window OnWall mount" },
+    ],
+  },
 ];
 
 export function getServiceBySlug(slug: string): ServiceCategory | undefined {

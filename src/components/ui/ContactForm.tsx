@@ -112,11 +112,14 @@ export default function ContactForm() {
           className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent transition-all"
         >
           <option value="">Select a service</option>
-          <option value="Bunkers & Bomb Shelters">Bunkers & Bomb Shelters</option>
           <option value="Panic & Safe Rooms">Panic & Safe Rooms</option>
-          <option value="Safes">Safes</option>
+          <option value="Vault Rooms">Vault Rooms</option>
+          <option value="Bunkers & Bomb Shelters">Bunkers & Bomb Shelters</option>
           <option value="Bulletproof Glass">Bulletproof Glass</option>
+          <option value="Any Type of Safes">Any Type of Safes</option>
           <option value="Bank Liquidation">Bank Liquidation</option>
+          <option value="Safe Deposit Boxes">Safe Deposit Boxes</option>
+          <option value="Liquid Digital Windows">Liquid Digital Windows</option>
           <option value="General Consultation">General Consultation</option>
           <option value="Emergency Service">Emergency Service</option>
           <option value="Other">Other</option>

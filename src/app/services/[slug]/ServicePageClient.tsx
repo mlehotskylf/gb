@@ -77,12 +77,46 @@ export default function ServicePageClient({
           </div>
         </section>
 
+        {/* LiquidView Videos — digital-windows only */}
+        {service.slug === "digital-windows" && (
+          <section className="bg-[#0a0a0f] py-14">
+            <div className="container-custom">
+              {/* Hero video */}
+              <div className="mb-4">
+                <video autoPlay muted loop playsInline preload="metadata" className="w-full rounded-xl shadow-2xl aspect-video object-cover">
+                  <source src="/videos/liquidview-usecases.mp4" type="video/mp4" />
+                </video>
+                <p className="text-gray-400 text-sm mt-2 text-center">Use Cases — Homes, Offices & Beyond</p>
+              </div>
+
+              {/* Remaining 3 videos */}
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-8">
+                <div>
+                  <video controls muted playsInline preload="metadata" className="w-full rounded-xl shadow-lg aspect-video object-cover">
+                    <source src="/videos/liquidview-sharktank.mp4" type="video/mp4" />
+                  </video>
+                  <p className="text-gray-400 text-sm mt-2 text-center">As Seen on Shark Tank — Season 17</p>
+                </div>
+                <div>
+                  <video controls muted playsInline preload="metadata" className="w-full rounded-xl shadow-lg aspect-video object-cover">
+                    <source src="/videos/liquidview-todayshow.mp4" type="video/mp4" />
+                  </video>
+                  <p className="text-gray-400 text-sm mt-2 text-center">Featured on Today Show — CES 2025 Top Innovation</p>
+                </div>
+                <div>
+                  <video controls muted playsInline preload="metadata" className="w-full rounded-xl shadow-lg aspect-video object-cover">
+                    <source src="/videos/liquidview-stanford.mp4" type="video/mp4" />
+                  </video>
+                  <p className="text-gray-400 text-sm mt-2 text-center">Stanford University Clinical Research</p>
+                </div>
+              </div>
+            </div>
+          </section>
+        )}
+
         {/* Service Details & Gallery */}
         <section className="bg-gray-50 py-12">
           <div className="container-custom">
-            <p className="text-base text-gray-700 leading-relaxed text-center max-w-3xl mx-auto mb-12">
-              {service.description}
-            </p>
             <h2 className="text-3xl font-bold mb-4 text-center">
               Project Gallery
             </h2>

@@ -17,6 +17,8 @@ const navigation = [
       { name: "Bulletproof Glass Doors & Windows", href: "/services/bulletproof-glass" },
       { name: "Any Type of Safes", href: "/services/safes" },
       { name: "Bank Liquidation", href: "/services/bank-liquidation" },
+      { name: "Safe Deposit Boxes", href: "/services/safe-deposit-boxes" },
+      { name: "Liquid Digital Windows", href: "/services/digital-windows" },
     ],
   },
   { name: "About", href: "/about" },

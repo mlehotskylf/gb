@@ -46,6 +46,8 @@ const servicesHubSchema = {
       { slug: "bulletproof-glass", name: "Bulletproof Glass" },
       { slug: "safes", name: "High-Security Safes" },
       { slug: "bank-liquidation", name: "Bank Vault Liquidation" },
+      { slug: "safe-deposit-boxes", name: "Safe Deposit Boxes" },
+      { slug: "digital-windows", name: "Liquid Digital Windows" },
     ].map((s, i) => ({
       "@type": "ListItem",
       position: i + 1,
