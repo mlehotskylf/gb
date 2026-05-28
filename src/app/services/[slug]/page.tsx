@@ -49,7 +49,7 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
     url: meta.canonical,
     image: `${BASE_URL}${service.coverImage}`,
     provider: {
-      "@type": "LocalBusiness",
+      "@type": "HomeAndConstructionBusiness",
       name: "Global Bunkers US",
       url: BASE_URL,
       telephone: "+14159908051",

@@ -24,12 +24,24 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     siteName: "Global Bunkers US",
+    images: [
+      {
+        url: "/images/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "Global Bunkers US — Custom Bunkers, Panic Rooms & Security Solutions",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    images: ["/images/og-image.png"],
   },
 };
 
 const jsonLd = {
   "@context": "https://schema.org",
-  "@type": "LocalBusiness",
+  "@type": "HomeAndConstructionBusiness",
   name: "Global Bunkers US",
   url: BASE_URL,
   telephone: "+14159908051",
@@ -82,6 +94,22 @@ const jsonLd = {
   // ],
 };
 
+const videoLd = {
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  name: "Global Bunkers US - Bunker Interior Walkthrough",
+  description:
+    "Interior walkthrough of a custom underground bunker built by Global Bunkers US in the San Francisco Bay Area.",
+  thumbnailUrl: `${BASE_URL}/images/hero/hero-1.jpg`,
+  contentUrl: `${BASE_URL}/videos/globalbunkers.mp4`,
+  uploadDate: "2024-09-11",
+  publisher: {
+    "@type": "Organization",
+    name: "Global Bunkers US",
+    url: BASE_URL,
+  },
+};
+
 const rawGaId = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID ?? "";
 const gaMeasurementId = /^G-[A-Z0-9]+$/.test(rawGaId) ? rawGaId : undefined;
 
@@ -96,6 +124,10 @@ export default function RootLayout({
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(videoLd) }}
         />
       </head>
       <body className="font-sans">

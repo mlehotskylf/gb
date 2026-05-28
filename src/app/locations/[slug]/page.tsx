@@ -55,7 +55,7 @@ export default function LocationPage({ params }: { params: { slug: string } }) {
     description: loc.metaDescription,
     url: canonical,
     provider: {
-      "@type": "LocalBusiness",
+      "@type": "HomeAndConstructionBusiness",
       name: "Global Bunkers US",
       url: BASE_URL,
       telephone: "+14159908051",
