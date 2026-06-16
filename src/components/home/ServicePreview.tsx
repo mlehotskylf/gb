@@ -12,7 +12,7 @@ const services = [
   },
   {
     id: "vault-rooms",
-    title: "Vault Rooms",
+    title: "Vault Doors and Room",
     description: "Purpose-built steel and concrete rooms for protecting valuables",
     image: "/images/galleries/vault-rooms/panic-20.jpg",
     link: "/services/vault-rooms",

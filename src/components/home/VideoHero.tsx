@@ -4,7 +4,7 @@ import Link from "next/link";
 
 const serviceLinks = [
   { label: "Panic & Safe Rooms", href: "/services/panic-safe-rooms" },
-  { label: "Vault Rooms", href: "/services/vault-rooms" },
+  { label: "Vault Doors and Room", href: "/services/vault-rooms" },
   { label: "Bunkers & Bomb Shelters", href: "/services/bunkers" },
   { label: "Bulletproof Glass", href: "/services/bulletproof-glass" },
   { label: "Any Type of Safes", href: "/services/safes" },

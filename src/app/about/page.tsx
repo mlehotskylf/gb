@@ -126,7 +126,7 @@ export default function AboutPage() {
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {[
               { title: "Panic & Safe Rooms", description: "Secure, fortified rooms integrated into your home or business for emergency protection and valuable storage.", href: "/services/panic-safe-rooms" },
-              { title: "Vault Rooms", description: "Purpose-built steel and concrete rooms for protecting valuables, firearms collections, or sensitive assets.", href: "/services/vault-rooms" },
+              { title: "Vault Doors and Room", description: "Purpose-built steel and concrete rooms for protecting valuables, firearms collections, or sensitive assets.", href: "/services/vault-rooms" },
               { title: "Bunkers & Bomb Shelters", description: "Custom-designed underground fortifications built to withstand extreme conditions and provide ultimate protection.", href: "/services/bunkers" },
               { title: "Bulletproof Glass Doors & Windows", description: "Military-grade transparent armor for windows, doors, and partitions to protect against ballistic threats.", href: "/services/bulletproof-glass" },
               { title: "Any Type of Safes", description: "Any type of safe from compact personal safes to large vault systems for maximum security of your valuables.", href: "/services/safes" },

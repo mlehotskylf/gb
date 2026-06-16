@@ -42,7 +42,7 @@ export const serviceMetaMap: Record<string, ServiceMeta> = {
     canonical: `${BASE_URL}/services/panic-safe-rooms`,
   },
   "vault-rooms": {
-    title: "Vault Rooms | Bank-Grade Security | Bay Area & California",
+    title: "Vault Doors and Room | Bank-Grade Security | Bay Area & California",
     description:
       "Purpose-built vault rooms fabricated from heavy steel plate with reinforced concrete, ballistic doors, and advanced locking mechanisms. Protecting valuables, firearms, and sensitive assets across the Bay Area and California since 1988.",
     keywords: [

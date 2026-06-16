@@ -62,7 +62,7 @@ export const serviceCategories: ServiceCategory[] = [
   },
   {
     id: "vault-rooms",
-    title: "Vault Rooms",
+    title: "Vault Doors and Room",
     slug: "vault-rooms",
     description:
       "Purpose-built vault rooms combining bank-grade security with custom design. Fabricated from heavy steel plate with reinforced concrete, ballistic doors, and advanced locking mechanisms — ideal for protecting valuables, firearms collections, or sensitive assets at home or in commercial settings.",
