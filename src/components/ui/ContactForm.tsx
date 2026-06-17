@@ -113,7 +113,7 @@ export default function ContactForm() {
         >
           <option value="">Select a service</option>
           <option value="Panic & Safe Rooms">Panic & Safe Rooms</option>
-          <option value="Vault Doors and Room">Vault Doors and Room</option>
+          <option value="Vaults & Vault Doors">Vaults & Vault Doors</option>
           <option value="Bunkers & Bomb Shelters">Bunkers & Bomb Shelters</option>
           <option value="Bulletproof Glass">Bulletproof Glass</option>
           <option value="Any Type of Safes">Any Type of Safes</option>

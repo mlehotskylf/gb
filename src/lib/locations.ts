@@ -20,7 +20,7 @@ export interface LocationContent {
 
 const ALL_SERVICES = [
   { slug: "panic-safe-rooms", name: "Panic & Safe Rooms" },
-  { slug: "vault-rooms", name: "Vault Doors and Room" },
+  { slug: "vault-rooms", name: "Vaults & Vault Doors" },
   { slug: "bunkers", name: "Bunkers & Bomb Shelters" },
   { slug: "bulletproof-glass", name: "Bulletproof Glass" },
   { slug: "safes", name: "High-Security Safes" },
@@ -78,7 +78,7 @@ export const locations: Record<string, LocationContent> = {
       },
       {
         slug: "vault-rooms",
-        name: "Vault Doors and Room",
+        name: "Vaults & Vault Doors",
         angle:
           "Popular with collectors and family offices. Vault rooms in Palo Alto often pair with wine storage, watch winders, and concealed entry from a library or office. Reclaimed bank vault doors from our liquidation inventory are a frequent choice for cost and architectural impact.",
       },
@@ -146,7 +146,7 @@ export const locations: Record<string, LocationContent> = {
     servicesFocus: withAll([
       {
         slug: "vault-rooms",
-        name: "Vault Doors and Room",
+        name: "Vaults & Vault Doors",
         angle:
           "Atherton vault rooms are often the largest residential vaults we build — 200 to 500 square feet, with custom interior fit-out for art, wine, jewelry, and firearms collections. Frequently paired with reclaimed bank vault doors for both security and architectural impact.",
       },
@@ -238,7 +238,7 @@ export const locations: Record<string, LocationContent> = {
       },
       {
         slug: "vault-rooms",
-        name: "Vault Doors and Room",
+        name: "Vaults & Vault Doors",
         angle:
           "Marin vault rooms frequently include climate control sized for wine collections, fine art, and document storage. Many of our Marin installations integrate the vault into a wine cellar or basement library.",
       },
@@ -306,7 +306,7 @@ export const locations: Record<string, LocationContent> = {
       },
       {
         slug: "vault-rooms",
-        name: "Vault Doors and Room",
+        name: "Vaults & Vault Doors",
         angle:
           "Walk-in vault rooms paired with climate-controlled wine cellars are among our most-requested Hillsborough installations. Reclaimed bank vault doors from our liquidation inventory provide both security and a striking architectural feature.",
       },
@@ -387,7 +387,7 @@ export const locations: Record<string, LocationContent> = {
       },
       {
         slug: "vault-rooms",
-        name: "Vault Doors and Room",
+        name: "Vaults & Vault Doors",
         angle:
           "Vault rooms in San Francisco hill homes are often located in lower-level wine cellars, basements, or repurposed garage spaces. Reclaimed bank vault doors from our liquidation inventory are particularly popular for these projects — they pair well with the architectural language of the home and provide bank-grade security.",
       },
@@ -468,7 +468,7 @@ export const locations: Record<string, LocationContent> = {
       },
       {
         slug: "vault-rooms",
-        name: "Vault Doors and Room",
+        name: "Vaults & Vault Doors",
         angle:
           "Walk-in vault rooms for art, wine, watch, and firearm collections are a common Woodside request. Many installations pair a climate-controlled wine cellar with a vault room behind a reclaimed bank vault door — both architecturally striking and bank-grade secure.",
       },
@@ -555,7 +555,7 @@ export const locations: Record<string, LocationContent> = {
       },
       {
         slug: "vault-rooms",
-        name: "Vault Doors and Room",
+        name: "Vaults & Vault Doors",
         angle:
           "Walk-in vault rooms for art, wine, watch, and document storage. Often paired with climate-controlled wine cellars, with reclaimed bank vault doors from our liquidation inventory as a frequent architectural and security choice.",
       },
@@ -624,7 +624,7 @@ export const locations: Record<string, LocationContent> = {
     servicesFocus: withAll([
       {
         slug: "vault-rooms",
-        name: "Vault Doors and Room",
+        name: "Vaults & Vault Doors",
         angle:
           "Wine-cellar-integrated vault rooms are our most-requested Napa Valley installation. We pair climate-controlled wine storage with vault-grade physical security — often using reclaimed bank vault doors from our liquidation inventory for both security and architectural impact.",
       },

@@ -43,7 +43,7 @@ const servicesHubSchema = {
     "@type": "ItemList",
     itemListElement: [
       { slug: "panic-safe-rooms", name: "Panic & Safe Rooms" },
-      { slug: "vault-rooms", name: "Vault Doors and Room" },
+      { slug: "vault-rooms", name: "Vaults & Vault Doors" },
       { slug: "bunkers", name: "Bunkers & Bomb Shelters" },
       { slug: "bulletproof-glass", name: "Bulletproof Glass" },
       { slug: "safes", name: "High-Security Safes" },

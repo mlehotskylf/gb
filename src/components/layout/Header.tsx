@@ -12,7 +12,7 @@ const navigation = [
     href: "/services",
     submenu: [
       { name: "Panic & Safe Rooms", href: "/services/panic-safe-rooms" },
-      { name: "Vault Doors and Room", href: "/services/vault-rooms" },
+      { name: "Vaults & Vault Doors", href: "/services/vault-rooms" },
       { name: "Bunkers & Bomb Shelters", href: "/services/bunkers" },
       { name: "Bulletproof Glass Doors & Windows", href: "/services/bulletproof-glass" },
       { name: "Any Type of Safes", href: "/services/safes" },
