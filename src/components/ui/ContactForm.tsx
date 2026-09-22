@@ -37,14 +37,14 @@ export default function ContactForm() {
         setStatus({
           type: "error",
           message:
-            "Something went wrong. Please call us directly at (415) 990-8051.",
+            "Something went wrong. Please call us directly at (415) 755-3313.",
         });
       }
     } catch {
       setStatus({
         type: "error",
         message:
-          "Something went wrong. Please call us directly at (415) 990-8051.",
+          "Something went wrong. Please call us directly at (415) 755-3313.",
       });
     } finally {
       setIsSubmitting(false);

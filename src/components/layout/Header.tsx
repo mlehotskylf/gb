@@ -106,10 +106,10 @@ export default function Header() {
           {/* Contact Info */}
           <div className="hidden lg:block">
             <a
-              href="tel:+14159908051"
+              href="tel:+14157553313"
               className="text-lg font-bold text-primary hover:text-accent transition-colors"
             >
-              (415) 990-8051
+              (415) 755-3313
             </a>
             <p className="text-xs text-gray-600">24/7 Emergency</p>
           </div>
@@ -221,10 +221,10 @@ export default function Header() {
             ))}
             <div className="mt-4 pt-4 border-t border-gray-200">
               <a
-                href="tel:+14159908051"
+                href="tel:+14157553313"
                 className="block text-lg font-bold text-primary"
               >
-                (415) 990-8051
+                (415) 755-3313
               </a>
               <p className="text-sm text-gray-600">24/7 Emergency</p>
             </div>

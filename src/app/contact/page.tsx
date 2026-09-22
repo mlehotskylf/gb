@@ -7,7 +7,7 @@ const BASE_URL =
 export const metadata: Metadata = {
   title: "Contact Global Bunkers US | San Francisco, CA 94123",
   description:
-    "Contact Global Bunkers US in San Francisco, CA. Call (415) 990-8051 for custom bunkers, panic rooms & safes. 24/7 emergency service. Free consultation.",
+    "Contact Global Bunkers US in San Francisco, CA. Call (415) 755-3313 for custom bunkers, panic rooms & safes. 24/7 emergency service. Free consultation.",
   keywords: [
     "contact Global Bunkers",
     "security company San Francisco",
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Contact Global Bunkers US | San Francisco, CA 94123",
     description:
-      "Contact Global Bunkers US in San Francisco, CA. Call (415) 990-8051 for custom bunkers, panic rooms & safes. 24/7 emergency service. Free consultation.",
+      "Contact Global Bunkers US in San Francisco, CA. Call (415) 755-3313 for custom bunkers, panic rooms & safes. 24/7 emergency service. Free consultation.",
     url: `${BASE_URL}/contact`,
   },
 };
@@ -75,10 +75,10 @@ export default function ContactPage() {
                   <div>
                     <h3 className="font-semibold text-lg mb-1">Phone</h3>
                     <a
-                      href="tel:+14159908051"
+                      href="tel:+14157553313"
                       className="text-primary hover:text-accent text-lg font-bold transition-colors"
                     >
-                      (415) 990-8051
+                      (415) 755-3313
                     </a>
                     <p className="text-sm text-gray-600 mt-1">
                       24/7 Emergency Availability

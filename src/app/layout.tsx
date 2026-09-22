@@ -44,7 +44,7 @@ const jsonLd = {
   "@type": "HomeAndConstructionBusiness",
   name: "Global Bunkers US",
   url: BASE_URL,
-  telephone: "+14159908051",
+  telephone: "+14157553313",
   email: "contact@globalbunkers.us",
   foundingDate: "1988",
   priceRange: "$$$",

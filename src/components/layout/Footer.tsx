@@ -82,10 +82,10 @@ export default function Footer() {
               <div>
                 <p className="font-semibold text-white mb-1">Phone:</p>
                 <a
-                  href="tel:+14159908051"
+                  href="tel:+14157553313"
                   className="hover:text-white transition-colors"
                 >
-                  (415) 990-8051
+                  (415) 755-3313
                 </a>
                 <p className="text-sm mt-1">24/7 Emergency Availability</p>
               </div>

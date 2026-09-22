@@ -58,7 +58,7 @@ export default function LocationPage({ params }: { params: { slug: string } }) {
       "@type": "HomeAndConstructionBusiness",
       name: "Global Bunkers US",
       url: BASE_URL,
-      telephone: "+14159908051",
+      telephone: "+14157553313",
     },
     areaServed: [
       { "@type": "City", name: loc.city },
