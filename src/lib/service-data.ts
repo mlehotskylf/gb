@@ -7,11 +7,9 @@ export const serviceCategories: ServiceCategory[] = [
     slug: "panic-safe-rooms",
     description:
       "Custom-built secure rooms designed for emergency protection. Integrated seamlessly into your home or business with reinforced walls, communication systems, and air filtration.",
-    coverImage: "/images/galleries/panic-safe-rooms/panic-1.jpg",
-    coverImagePosition: "center 20%",
+    coverImage: "/images/galleries/panic-safe-rooms/cover.jpg",
     images: [
-      { id: "panic-1", url: "/images/galleries/panic-safe-rooms/panic-1.jpg", alt: "Panic room entrance" },
-      { id: "panic-2", url: "/images/galleries/panic-safe-rooms/panic-2.jpg", alt: "Safe room door system" },
+      { id: "panic-1", url: "/images/galleries/panic-safe-rooms/cover.jpg", alt: "Safe room layout illustration" },
       { id: "panic-3", url: "/images/galleries/panic-safe-rooms/panic-3.jpg", alt: "Residential panic room" },
       { id: "panic-4", url: "/images/galleries/panic-safe-rooms/panic-4.jpg", alt: "Safe room interior" },
       { id: "panic-5", url: "/images/galleries/panic-safe-rooms/panic-5.jpg", alt: "Panic room security door" },
@@ -68,7 +66,6 @@ export const serviceCategories: ServiceCategory[] = [
       "Purpose-built vault rooms combining bank-grade security with custom design. Fabricated from heavy steel plate with reinforced concrete, ballistic doors, and advanced locking mechanisms — ideal for protecting valuables, firearms collections, or sensitive assets at home or in commercial settings.",
     coverImage: "/images/galleries/vault-rooms/panic-20.jpg",
     images: [
-      { id: "vault-1", url: "/images/galleries/vault-rooms/panic-1.jpg", alt: "Vault room door installation" },
       { id: "vault-2", url: "/images/galleries/vault-rooms/panic-5.jpg", alt: "Steel plate fabrication for vault room" },
       { id: "vault-3", url: "/images/galleries/vault-rooms/panic-10.jpg", alt: "Heavy vault door delivery" },
       { id: "vault-4", url: "/images/galleries/vault-rooms/panic-15.jpg", alt: "Vault door unboxing and installation" },

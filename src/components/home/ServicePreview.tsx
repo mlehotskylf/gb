@@ -6,9 +6,8 @@ const services = [
     id: "panic-safe-rooms",
     title: "Panic & Safe Rooms",
     description: "Custom-built secure rooms for ultimate protection",
-    image: "/images/galleries/panic-safe-rooms/panic-1.jpg",
+    image: "/images/galleries/panic-safe-rooms/cover.jpg",
     link: "/services/panic-safe-rooms",
-    imagePosition: "center 20%",
   },
   {
     id: "vault-rooms",
