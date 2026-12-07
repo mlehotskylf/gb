@@ -15,9 +15,13 @@ export async function POST(request: Request) {
     return NextResponse.json({ error: "Invalid request body" }, { status: 400 });
   }
 
-  const { name, email, service, message } = body as Record<string, unknown>;
+  const { name, email, phone, service, message } = body as Record<string, unknown>;
 
   if (typeof name !== "string" || typeof email !== "string" || typeof message !== "string") {
+    return NextResponse.json({ error: "Invalid field types" }, { status: 400 });
+  }
+
+  if (phone !== undefined && typeof phone !== "string") {
     return NextResponse.json({ error: "Invalid field types" }, { status: 400 });
   }
 
@@ -58,6 +62,7 @@ export async function POST(request: Request) {
   const safeService = typeof service === "string"
     ? service.replace(/[\r\n]/g, " ").trim()
     : "";
+  const safePhone = phone?.trim() ?? "";
 
   const subject = `New inquiry – ${safeService || "General"} – ${safeName}`;
 
@@ -81,10 +86,18 @@ export async function POST(request: Request) {
           </td>
         </tr>
         <tr style="background-color: #f9f9f9;">
+          <td style="font-weight: bold; border-bottom: 1px solid #e0e0e0;">Phone</td>
+          <td style="border-bottom: 1px solid #e0e0e0;">${
+            safePhone
+              ? `<a href="tel:${safePhone.replace(/[^\d+]/g, "")}" style="color: #1a1a1a;">${escapeHtml(safePhone)}</a>`
+              : "Not provided"
+          }</td>
+        </tr>
+        <tr>
           <td style="font-weight: bold; border-bottom: 1px solid #e0e0e0;">Service</td>
           <td style="border-bottom: 1px solid #e0e0e0;">${escapeHtml(safeService || "Not specified")}</td>
         </tr>
-        <tr>
+        <tr style="background-color: #f9f9f9;">
           <td style="font-weight: bold; vertical-align: top; padding-top: 14px;">Message</td>
           <td style="white-space: pre-wrap;">${escapeHtml(message)}</td>
         </tr>

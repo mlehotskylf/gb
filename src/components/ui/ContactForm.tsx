@@ -6,6 +6,7 @@ export default function ContactForm() {
   const [formData, setFormData] = useState({
     name: "",
     email: "",
+    phone: "",
     service: "",
     message: "",
   });
@@ -32,7 +33,7 @@ export default function ContactForm() {
           type: "success",
           message: "Thank you! We'll be in touch within 24 hours.",
         });
-        setFormData({ name: "", email: "", service: "", message: "" });
+        setFormData({ name: "", email: "", phone: "", service: "", message: "" });
       } else {
         setStatus({
           type: "error",
@@ -95,6 +96,23 @@ export default function ContactForm() {
           required
           className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent transition-all"
           placeholder="your.email@example.com"
+        />
+      </div>
+
+      {/* Phone */}
+      <div>
+        <label htmlFor="phone" className="block text-sm font-semibold mb-2">
+          Phone
+        </label>
+        <input
+          type="tel"
+          id="phone"
+          name="phone"
+          value={formData.phone}
+          onChange={handleChange}
+          autoComplete="tel"
+          className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent transition-all"
+          placeholder="(555) 555-5555"
         />
       </div>
 
