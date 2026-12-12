@@ -15,24 +15,33 @@ export async function POST(request: Request) {
     return NextResponse.json({ error: "Invalid request body" }, { status: 400 });
   }
 
-  const { name, email, phone, service, message } = body as Record<string, unknown>;
+  const { name, email, phone, city, service, message } = body as Record<string, unknown>;
 
-  if (typeof name !== "string" || typeof email !== "string" || typeof message !== "string") {
+  if (typeof name !== "string" || typeof message !== "string") {
     return NextResponse.json({ error: "Invalid field types" }, { status: 400 });
   }
 
-  if (phone !== undefined && typeof phone !== "string") {
+  if (
+    (email !== undefined && typeof email !== "string") ||
+    (phone !== undefined && typeof phone !== "string") ||
+    (city !== undefined && typeof city !== "string")
+  ) {
     return NextResponse.json({ error: "Invalid field types" }, { status: 400 });
   }
 
-  if (!name.trim() || !email.trim() || !message.trim()) {
+  const safeEmail = email?.trim() ?? "";
+  const safePhone = phone?.trim() ?? "";
+  const safeCity = city?.trim() ?? "";
+
+  // A lead must leave at least one way to reach them
+  if (!name.trim() || !message.trim() || (!safeEmail && !safePhone)) {
     return NextResponse.json(
       { error: "Missing required fields" },
       { status: 400 }
     );
   }
 
-  if (!EMAIL_RE.test(email)) {
+  if (safeEmail && !EMAIL_RE.test(safeEmail)) {
     return NextResponse.json(
       { error: "Invalid email address" },
       { status: 400 }
@@ -62,7 +71,6 @@ export async function POST(request: Request) {
   const safeService = typeof service === "string"
     ? service.replace(/[\r\n]/g, " ").trim()
     : "";
-  const safePhone = phone?.trim() ?? "";
 
   const subject = `New inquiry – ${safeService || "General"} – ${safeName}`;
 
@@ -81,9 +89,11 @@ export async function POST(request: Request) {
         </tr>
         <tr>
           <td style="font-weight: bold; border-bottom: 1px solid #e0e0e0;">Email</td>
-          <td style="border-bottom: 1px solid #e0e0e0;">
-            <a href="mailto:${escapeHtml(email)}" style="color: #1a1a1a;">${escapeHtml(email)}</a>
-          </td>
+          <td style="border-bottom: 1px solid #e0e0e0;">${
+            safeEmail
+              ? `<a href="mailto:${escapeHtml(safeEmail)}" style="color: #1a1a1a;">${escapeHtml(safeEmail)}</a>`
+              : "Not provided"
+          }</td>
         </tr>
         <tr style="background-color: #f9f9f9;">
           <td style="font-weight: bold; border-bottom: 1px solid #e0e0e0;">Phone</td>
@@ -94,10 +104,14 @@ export async function POST(request: Request) {
           }</td>
         </tr>
         <tr>
+          <td style="font-weight: bold; border-bottom: 1px solid #e0e0e0;">City</td>
+          <td style="border-bottom: 1px solid #e0e0e0;">${escapeHtml(safeCity || "Not provided")}</td>
+        </tr>
+        <tr style="background-color: #f9f9f9;">
           <td style="font-weight: bold; border-bottom: 1px solid #e0e0e0;">Service</td>
           <td style="border-bottom: 1px solid #e0e0e0;">${escapeHtml(safeService || "Not specified")}</td>
         </tr>
-        <tr style="background-color: #f9f9f9;">
+        <tr>
           <td style="font-weight: bold; vertical-align: top; padding-top: 14px;">Message</td>
           <td style="white-space: pre-wrap;">${escapeHtml(message)}</td>
         </tr>
@@ -110,7 +124,7 @@ export async function POST(request: Request) {
       from,
       to,
       ...(cc ? { cc } : {}),
-      replyTo: email,
+      ...(safeEmail ? { replyTo: safeEmail } : {}),
       subject,
       html,
     });

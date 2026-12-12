@@ -6,6 +6,8 @@ import Image from "next/image";
 import { serviceCategories } from "@/lib/service-data";
 import { seoContent } from "@/lib/seo-content";
 import Lightbox from "@/components/ui/Lightbox";
+import ContactForm from "@/components/ui/ContactForm";
+import { WHATSAPP_URL } from "@/lib/contact";
 import type { ServiceCategory } from "@/types";
 
 const GALLERY_PREVIEW_COUNT = 6;
@@ -80,13 +82,18 @@ export default function ServicePageClient({
             <p className="text-xl md:text-2xl max-w-3xl">
               {service.description}
             </p>
+            {seo?.priceNote && (
+              <p className="inline-block mt-6 px-4 py-3 text-lg bg-white/10 border border-white/20 rounded-lg">
+                {seo.priceNote}
+              </p>
+            )}
             <div className="flex flex-col sm:flex-row gap-4 mt-8">
-              <Link
-                href="/contact#contact-form"
+              <a
+                href="#quote"
                 className="btn-primary text-lg px-8 py-4 text-center"
               >
                 Get a Free Estimate
-              </Link>
+              </a>
               <a
                 href="tel:+14157553313"
                 className="inline-flex items-center justify-center gap-2 px-8 py-4 text-lg font-semibold rounded-lg border-2 border-white/40 hover:border-white transition-colors"
@@ -200,6 +207,48 @@ export default function ServicePageClient({
                 </button>
               </div>
             )}
+          </div>
+        </section>
+
+        {/* Quote Form */}
+        <section
+          id="quote"
+          className="section-padding bg-[#1e2d45] text-white scroll-mt-20"
+        >
+          <div className="container-custom">
+            <div className="grid lg:grid-cols-2 gap-12 items-center">
+              <div>
+                <h2 className="text-3xl md:text-4xl font-bold mb-6">
+                  Get a Free Estimate
+                </h2>
+                <p className="text-xl text-gray-300 mb-6">
+                  Tell us what you need and we&apos;ll get back to you within
+                  24 hours. Estimates are free and come with no obligation.
+                </p>
+                <p className="text-lg text-gray-300">
+                  Prefer to talk? Call{" "}
+                  <a
+                    href="tel:+14157553313"
+                    className="font-bold text-white hover:underline"
+                  >
+                    (415) 755-3313
+                  </a>{" "}
+                  or{" "}
+                  <a
+                    href={WHATSAPP_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="font-bold text-white hover:underline"
+                  >
+                    message us on WhatsApp
+                  </a>
+                  .
+                </p>
+              </div>
+              <div className="bg-gray-50 text-gray-900 p-8 rounded-xl shadow-lg">
+                <ContactForm service={service.title} />
+              </div>
+            </div>
           </div>
         </section>
 

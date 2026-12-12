@@ -43,6 +43,7 @@ const FEATURED_ORDER = [
   "hillsborough",
   "woodside",
   "palo-alto",
+  "san-jose",
   "los-altos-hills",
   "sf-pacific-heights",
   "marin-county",

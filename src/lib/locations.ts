@@ -112,6 +112,82 @@ export const locations: Record<string, LocationContent> = {
       "If you're considering a panic room, vault, or other security installation at your Palo Alto home or business, the first step is a confidential consultation. We'll walk the property, discuss your concerns, and outline what's feasible — at no cost and no obligation.",
   },
 
+  "san-jose": {
+    slug: "san-jose",
+    city: "San Jose",
+    region: "Silicon Valley",
+    county: "Santa Clara County",
+    metaTitle: "Bunkers, Panic Rooms & Safes in San Jose, CA | Global Bunkers US",
+    metaDescription:
+      "Underground bunkers, backyard shelters, panic rooms, vault doors, and safes in San Jose, CA. Bay Area company since 1988. Free on-site estimate.",
+    keywords: [
+      "bunker San Jose",
+      "underground shelter San Jose",
+      "panic room San Jose",
+      "safe room San Jose",
+      "safe installation San Jose",
+      "vault door San Jose",
+      "South Bay security",
+    ],
+    heroTagline: "Bunkers, Panic Rooms & Safes in San Jose",
+    heroSubhead:
+      "Underground shelters, panic rooms, vault doors, and high-security safes for homes and businesses across San Jose and the South Bay. A Bay Area company since 1988.",
+    introParagraphs: [
+      "San Jose is the largest city in the Bay Area and the center of Silicon Valley, with neighborhoods that range from the older homes of Willow Glen and the Rose Garden to the hillside properties of Almaden Valley, Evergreen, and Silver Creek. Much of the city is single-family homes on their own lots, which makes San Jose one of the more practical places in the Bay Area to add an underground shelter, a panic room, or a properly installed safe.",
+      "Global Bunkers US has designed, fabricated, and installed security structures across the Bay Area since 1988. For San Jose and the neighboring South Bay cities — Santa Clara, Campbell, Cupertino, Saratoga, Los Gatos, and Milpitas — we handle the whole project: site assessment, engineering, permit coordination, fabrication, and installation.",
+    ],
+    whyThisAreaTitle: "Why San Jose Homeowners Add a Shelter or Safe Room",
+    whyThisArea: [
+      "Earthquake and emergency preparedness: after a major earthquake, a household may be without power, water, or outside help for days. A shelter with its own power, water, and air filtration is built for exactly that.",
+      "Room to build: single-family lots in areas such as Almaden Valley, Evergreen, and Cambrian often have the backyard space and access a below-grade shelter needs.",
+      "Valuables kept at home: tech professionals and business owners who keep documents, firearms, jewelry, or hardware wallets at home want vault-grade storage rather than a store-bought safe.",
+      "A shelter doesn't have to sit empty: it can be designed to double as a home gym, wine cellar, storage room, or office when it isn't needed for protection.",
+    ],
+    servicesIntro:
+      "The projects that fit San Jose homes best are backyard underground shelters, panic rooms built into an existing room, and professionally installed safes. Every project starts with a free site visit to check access, soil, and structure and to talk through what you need.",
+    servicesFocus: withAll([
+      {
+        slug: "bunkers",
+        name: "Bunkers & Bomb Shelters",
+        angle:
+          "A below-grade shelter, typically in the backyard, built with a reinforced concrete and steel shell, a blast-rated door, and NBC air filtration, with optional power, water, and sanitation systems. Residential bunkers generally start around $150,000 for a compact shelter; the price depends on size, depth, and site conditions.",
+      },
+      {
+        slug: "panic-safe-rooms",
+        name: "Panic & Safe Rooms",
+        angle:
+          "A walk-in closet, spare bedroom, or other interior room converted into a reinforced space with a ballistic-rated steel door, independent communications, and air filtration. Because it is built inside the existing house, it needs no excavation.",
+      },
+      {
+        slug: "safes",
+        name: "High-Security Safes",
+        angle:
+          "Gun safes, jewelry safes, fireproof safes, and TL-rated high-security safes, delivered and installed. We assess the floor's load capacity and anchor the safe to the manufacturer's specifications.",
+      },
+    ]),
+    considerationsTitle: "Building & Permit Considerations in San Jose",
+    considerations: [
+      {
+        title: "Permits",
+        body: "Underground shelters and structural changes inside a house need building permits. Within city limits these go through the City of San José Planning, Building and Code Enforcement department; properties in unincorporated areas fall under Santa Clara County. We handle permit coordination as part of the project.",
+      },
+      {
+        title: "Soil, groundwater, and earthquakes",
+        body: "Much of the Santa Clara Valley floor has expansive clay soil, and groundwater can be shallow in lower-lying parts of the city, especially toward the Bay and along the Guadalupe River and Coyote Creek. Both affect how a below-grade structure is designed and waterproofed, so every underground project starts with a site-specific geotechnical assessment. San Jose also lies between the San Andreas Fault and the Hayward and Calaveras faults, and every structure we build is engineered to current seismic codes.",
+      },
+      {
+        title: "Homes without basements",
+        body: "Most San Jose homes, including the ranch houses built from the 1950s through the 1970s, sit on concrete slabs or crawl spaces and have no basement. A shelter is therefore usually a separate structure in the yard, while panic rooms and vault doors are built into ground-floor rooms, with the floor reinforced where needed to carry the weight.",
+      },
+      {
+        title: "Access for equipment",
+        body: "Excavation equipment, steel, and concrete have to reach the backyard. Side-yard width, fences, pools, and overhead lines all matter, and buried utilities must be located before digging. We check access on the first visit so the estimate reflects how the shelter will actually be built.",
+      },
+    ],
+    closing:
+      "If you are thinking about a shelter, panic room, or safe for your San Jose home or business, start with a free on-site estimate. We'll walk the property, talk through what you need, and tell you what is feasible — at no cost and no obligation.",
+  },
+
   atherton: {
     slug: "atherton",
     city: "Atherton",

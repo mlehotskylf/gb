@@ -1,4 +1,6 @@
 export interface ServiceSeoContent {
+  // Short price line shown at the top of the service page
+  priceNote?: string;
   aboutTitle: string;
   aboutParagraphs: string[];
   featuresTitle: string;
@@ -117,12 +119,14 @@ export const seoContent: Record<string, ServiceSeoContent> = {
   },
 
   bunkers: {
+    priceNote:
+      "Typical cost: from about $150,000 for a compact residential bunker. On-site estimates are free.",
     aboutTitle: "About Our Bunker & Bomb Shelter Service",
     aboutParagraphs: [
       "An underground bunker is the highest level of personal protection available — a fully self-contained structure built below grade and engineered to withstand blast forces, seismic events, and prolonged isolation from the surface. Our bunkers feature reinforced concrete and steel construction, blast-resistant doors, NBC air filtration, independent power generation, and water purification systems. Many projects pair an underground bunker with an above-ground <a href=\"/services/panic-safe-rooms\">panic room</a> for faster-response sheltering, plus a <a href=\"/services/vault-rooms\">vault room</a> for protecting valuables on the surface. Whether you need a compact emergency shelter for your family or a large-scale facility with months of off-grid capability, every bunker we design is purpose-built for long-term habitation under the most demanding conditions.",
       "Underground shelters serve a wide range of clients: families seeking protection from natural disasters and civil emergencies, property owners in wildfire-prone regions of California, high-net-worth individuals who require the ultimate level of personal security, and organizations that need hardened continuity-of-operations facilities. If you live in the Bay Area or anywhere along the West Coast, the combination of seismic risk, wildfire exposure, and urban density makes a professionally engineered bunker a sound long-term investment in your family's safety.",
       "Global Bunkers has been engineering and constructing underground shelters since 1988 — more than 36 years of experience building structures that most contractors have never attempted. Based in the San Francisco Bay Area, we manage every stage from geotechnical survey and structural engineering through excavation, construction, and final systems commissioning. Every project is custom-designed to your site conditions, occupancy requirements, and protection goals. Our clients choose us because we bring proven expertise, meticulous engineering, and complete project management to every build.",
-      "Bunker projects in California demand specialized expertise that not every contractor brings to the table. Coastal sites in Marin County and along the Peninsula often face high water tables that change waterproofing requirements; Silicon Valley properties typically have tight setbacks and complex permit reviews; rural and wine-country properties in Napa, Sonoma, and the Central Coast offer larger footprints but require careful planning around well systems, septic, and wildfire-resilient site design. Wherever your property is located across the Bay Area or California — from <a href=\"/locations/atherton\">Atherton</a> and <a href=\"/locations/hillsborough\">Hillsborough</a> to <a href=\"/locations/napa-valley\">Napa Valley</a>, Lake Tahoe, and the Central Coast — we tailor the design to the specific geology, seismic profile, and climate of your site.",
+      "Bunker projects in California demand specialized expertise that not every contractor brings to the table. Coastal sites in Marin County and along the Peninsula often face high water tables that change waterproofing requirements; Silicon Valley properties typically have tight setbacks and complex permit reviews; rural and wine-country properties in Napa, Sonoma, and the Central Coast offer larger footprints but require careful planning around well systems, septic, and wildfire-resilient site design. Wherever your property is located across the Bay Area or California — from <a href=\"/locations/san-jose\">San Jose</a>, <a href=\"/locations/atherton\">Atherton</a>, and <a href=\"/locations/hillsborough\">Hillsborough</a> to <a href=\"/locations/napa-valley\">Napa Valley</a>, Lake Tahoe, and the Central Coast — we tailor the design to the specific geology, seismic profile, and climate of your site.",
     ],
     featuresTitle: "What's Included",
     features: [

@@ -3,14 +3,19 @@
 import { useState, FormEvent } from "react";
 import { trackEvent } from "@/lib/analytics";
 
-export default function ContactForm() {
-  const [formData, setFormData] = useState({
+// With a `service`, this is the short quote form used on service pages: it asks
+// for a phone number and city instead of an email and a service choice.
+export default function ContactForm({ service }: { service?: string }) {
+  const isQuote = service !== undefined;
+  const emptyForm = {
     name: "",
     email: "",
     phone: "",
-    service: "",
+    city: "",
+    service: service ?? "",
     message: "",
-  });
+  };
+  const [formData, setFormData] = useState(emptyForm);
   const [status, setStatus] = useState<{
     type: "success" | "error" | null;
     message: string;
@@ -35,7 +40,7 @@ export default function ContactForm() {
           type: "success",
           message: "Thank you! We'll be in touch within 24 hours.",
         });
-        setFormData({ name: "", email: "", phone: "", service: "", message: "" });
+        setFormData(emptyForm);
       } else {
         setStatus({
           type: "error",
@@ -85,26 +90,28 @@ export default function ContactForm() {
       </div>
 
       {/* Email */}
-      <div>
-        <label htmlFor="email" className="block text-sm font-semibold mb-2">
-          Email *
-        </label>
-        <input
-          type="email"
-          id="email"
-          name="email"
-          value={formData.email}
-          onChange={handleChange}
-          required
-          className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent transition-all"
-          placeholder="your.email@example.com"
-        />
-      </div>
+      {!isQuote && (
+        <div>
+          <label htmlFor="email" className="block text-sm font-semibold mb-2">
+            Email *
+          </label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            value={formData.email}
+            onChange={handleChange}
+            required
+            className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent transition-all"
+            placeholder="your.email@example.com"
+          />
+        </div>
+      )}
 
       {/* Phone */}
       <div>
         <label htmlFor="phone" className="block text-sm font-semibold mb-2">
-          Phone
+          Phone{isQuote && " *"}
         </label>
         <input
           type="tel"
@@ -112,39 +119,61 @@ export default function ContactForm() {
           name="phone"
           value={formData.phone}
           onChange={handleChange}
+          required={isQuote}
           autoComplete="tel"
           className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent transition-all"
           placeholder="(555) 555-5555"
         />
       </div>
 
+      {/* City */}
+      {isQuote && (
+        <div>
+          <label htmlFor="city" className="block text-sm font-semibold mb-2">
+            City
+          </label>
+          <input
+            type="text"
+            id="city"
+            name="city"
+            value={formData.city}
+            onChange={handleChange}
+            autoComplete="address-level2"
+            className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent transition-all"
+            placeholder="Where is the property?"
+          />
+        </div>
+      )}
+
       {/* Service */}
-      <div>
-        <label htmlFor="service" className="block text-sm font-semibold mb-2">
-          Service *
-        </label>
-        <select
-          id="service"
-          name="service"
-          value={formData.service}
-          onChange={handleChange}
-          required
-          className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent transition-all"
-        >
-          <option value="">Select a service</option>
-          <option value="Panic & Safe Rooms">Panic & Safe Rooms</option>
-          <option value="Vaults & Vault Doors">Vaults & Vault Doors</option>
-          <option value="Bunkers & Bomb Shelters">Bunkers & Bomb Shelters</option>
-          <option value="Bulletproof Glass">Bulletproof Glass</option>
-          <option value="Any Type of Safes">Any Type of Safes</option>
-          <option value="Bank Liquidation">Bank Liquidation</option>
-          <option value="Safe Deposit Boxes">Safe Deposit Boxes</option>
-          <option value="Liquid Digital Windows">Liquid Digital Windows</option>
-          <option value="General Consultation">General Consultation</option>
-          <option value="Emergency Service">Emergency Service</option>
-          <option value="Other">Other</option>
-        </select>
-      </div>
+      {!isQuote && (
+        <div>
+          <label htmlFor="service" className="block text-sm font-semibold mb-2">
+            Service *
+          </label>
+          <select
+            id="service"
+            name="service"
+            value={formData.service}
+            onChange={handleChange}
+            required
+            className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent transition-all"
+          >
+            <option value="">Select a service</option>
+            <option value="Panic & Safe Rooms">Panic & Safe Rooms</option>
+            <option value="Vaults & Vault Doors">Vaults & Vault Doors</option>
+            <option value="Bunkers & Bomb Shelters">Bunkers & Bomb Shelters</option>
+            <option value="Bulletproof Glass">Bulletproof Glass</option>
+            <option value="Any Type of Safes">Any Type of Safes</option>
+            <option value="Bank Liquidation">Bank Liquidation</option>
+            <option value="Safe Deposit Boxes">Safe Deposit Boxes</option>
+            <option value="Liquid Digital Windows">Liquid Digital Windows</option>
+            <option value="General Consultation">General Consultation</option>
+            <option value="Emergency Service">Emergency Service</option>
+            <option value="Other">Other</option>
+          </select>
+        </div>
+      )}
 
       {/* Message */}
       <div>
@@ -157,7 +186,7 @@ export default function ContactForm() {
           value={formData.message}
           onChange={handleChange}
           required
-          rows={6}
+          rows={isQuote ? 4 : 6}
           className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent transition-all resize-none"
           placeholder="Tell us about your project or security needs..."
         />
@@ -206,6 +235,8 @@ export default function ContactForm() {
             </svg>
             Sending...
           </>
+        ) : isQuote ? (
+          "Get My Free Estimate"
         ) : (
           "Send Message"
         )}
