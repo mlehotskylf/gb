@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, FormEvent } from "react";
+import { trackEvent } from "@/lib/analytics";
 
 export default function ContactForm() {
   const [formData, setFormData] = useState({
@@ -29,6 +30,7 @@ export default function ContactForm() {
       });
 
       if (res.ok) {
+        trackEvent("generate_lead", { service: formData.service });
         setStatus({
           type: "success",
           message: "Thank you! We'll be in touch within 24 hours.",

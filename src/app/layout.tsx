@@ -4,6 +4,8 @@ import Script from "next/script";
 import "./globals.css";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
+import MobileContactBar from "@/components/layout/MobileContactBar";
+import ContactClickTracker from "@/components/layout/ContactClickTracker";
 import { serviceMetaMap } from "@/lib/service-metadata";
 import { allServiceAreas } from "@/lib/service-areas";
 
@@ -130,10 +132,12 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(videoLd) }}
         />
       </head>
-      <body className="font-sans">
+      <body className="font-sans pb-14 lg:pb-0">
         <Header />
         <main className="min-h-screen">{children}</main>
         <Footer />
+        <MobileContactBar />
+        <ContactClickTracker />
         {gaMeasurementId && (
           <>
             <Script

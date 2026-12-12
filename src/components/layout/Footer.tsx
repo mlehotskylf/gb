@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
+import { WHATSAPP_URL } from "@/lib/contact";
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -88,6 +89,17 @@ export default function Footer() {
                   (415) 755-3313
                 </a>
                 <p className="text-sm mt-1">24/7 Emergency Availability</p>
+              </div>
+              <div>
+                <p className="font-semibold text-white mb-1">WhatsApp:</p>
+                <a
+                  href={WHATSAPP_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-white transition-colors"
+                >
+                  Message us on WhatsApp
+                </a>
               </div>
               <div>
                 <p className="font-semibold text-white mb-1">Email:</p>

@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import ContactForm from "@/components/ui/ContactForm";
+import WhatsAppIcon from "@/components/ui/WhatsAppIcon";
+import { WHATSAPP_URL } from "@/lib/contact";
 
 const BASE_URL =
   process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.globalbunkers.us";
@@ -35,7 +37,7 @@ export default function ContactPage() {
           <p className="text-accent font-semibold tracking-widest uppercase text-sm mb-3">Get In Touch</p>
           <h1 className="text-4xl md:text-6xl font-bold mb-6">Contact Us</h1>
           <p className="text-xl text-gray-300 max-w-3xl">
-            We respond fast. Call us directly or fill out the form and
+            We respond fast. Call or WhatsApp us, or fill out the form and
             we&apos;ll be in touch within 24 hours.
           </p>
         </div>
@@ -49,7 +51,7 @@ export default function ContactPage() {
             <div>
               <h2 className="text-3xl font-bold mb-6">Get In Touch</h2>
               <p className="text-lg text-gray-700 mb-8">
-                For immediate assistance call us directly. For project
+                For immediate assistance call or WhatsApp us. For project
                 inquiries, fill out the form and we&apos;ll follow up within 24 hours.
               </p>
 
@@ -83,6 +85,24 @@ export default function ContactPage() {
                     <p className="text-sm text-gray-600 mt-1">
                       24/7 Emergency Availability
                     </p>
+                  </div>
+                </div>
+
+                {/* WhatsApp */}
+                <div className="flex items-start gap-4">
+                  <div className="w-12 h-12 bg-[#3d4f6b] rounded-full flex items-center justify-center flex-shrink-0">
+                    <WhatsAppIcon className="w-6 h-6 text-white" />
+                  </div>
+                  <div>
+                    <h3 className="font-semibold text-lg mb-1">WhatsApp</h3>
+                    <a
+                      href={WHATSAPP_URL}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-primary hover:text-accent transition-colors"
+                    >
+                      Message us on WhatsApp
+                    </a>
                   </div>
                 </div>
 
@@ -186,7 +206,7 @@ export default function ContactPage() {
 
             {/* Contact Form */}
             <div>
-              <div className="bg-gray-50 p-8 rounded-xl shadow-lg">
+              <div id="contact-form" className="bg-gray-50 p-8 rounded-xl shadow-lg scroll-mt-24">
                 <h2 className="text-2xl font-bold mb-6">Send Us a Message</h2>
                 <ContactForm />
               </div>
